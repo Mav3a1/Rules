@@ -1,0 +1,24 @@
+# NAME: FinTech
+# UPDATED: 2026-12-19
+# SOURCE: local, lufsx, v2fly
+# VENDORS: 1
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+
+# ==================== Wise ====================
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,tw.ee
+DOMAIN-SUFFIX,transferwise.co.nz
+DOMAIN-SUFFIX,transferwise.com.au
+DOMAIN-SUFFIX,transferwise.com.hk
+DOMAIN-SUFFIX,transferwise.com.sg
+DOMAIN-SUFFIX,transferwise.hk
+DOMAIN-SUFFIX,transferwise.jp
+DOMAIN-SUFFIX,transferwise.nz
+DOMAIN-SUFFIX,transferwise.sg
+DOMAIN-SUFFIX,transferwise.us
+DOMAIN-SUFFIX,wise.us
+DOMAIN-SUFFIX,transferwise.co.uk
+DOMAIN-SUFFIX,transferwise.tw
+DOMAIN-SUFFIX,transferwise.uk
