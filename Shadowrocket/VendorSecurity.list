@@ -1,18 +1,15 @@
 # NAME: VendorSecurity
 # UPDATED: 2026-12-19
 # SOURCE: local
-# VENDORS: 5
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 20
+# VENDORS: 4
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 21
 # TOTAL: 22
 
 # ==================== Bank · 汇丰 HSBC ====================
 DOMAIN,hsbc.edge.sdk.awswaf.com
 DOMAIN-SUFFIX,we-stats.com
 DOMAIN-SUFFIX,callsign.com
-
-# ==================== Bank · 奕丰 iFAST ====================
-DOMAIN,zapac2.zimperium.com
 
 # ==================== FinTech · Wise ====================
 DOMAIN-SUFFIX,dv.socure.io
@@ -21,6 +18,7 @@ DOMAIN-SUFFIX,dv.socure.io
 DOMAIN-SUFFIX,turingfraud.net
 
 # ==================== 通用安全服务（多家厂商共用） ====================
+DOMAIN-SUFFIX,zimperium.com
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,hcaptcha.com
